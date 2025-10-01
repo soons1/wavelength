@@ -1,0 +1,42 @@
+[
+  {
+    "left": "Hot",
+    "right": "Cold"
+  },
+  {
+    "left": "Big",
+    "right": "Small"
+  },
+  {
+    "left": "Fast",
+    "right": "Slow"
+  },
+  {
+    "left": "Loud",
+    "right": "Quiet"
+  },
+  {
+    "left": "Heavy",
+    "right": "Light"
+  },
+  {
+    "left": "Bright",
+    "right": "Dark"
+  },
+  {
+    "left": "Modern",
+    "right": "Ancient"
+  },
+  {
+    "left": "Expensive",
+    "right": "Cheap"
+  },
+  {
+    "left": "Hard",
+    "right": "Soft"
+  },
+  {
+    "left": "Wet",
+    "right": "Dry"
+  }
+]
